@@ -15,3 +15,8 @@ See [MVP.md](MVP.md) for the current flow. The earlier direct-cart idea and rest
 ## Provenance
 
 The original Loststar repository began with a blind-box lunch plan on 1 Dec 2026 (`cc4efb9`) and archived its restaurant research on 2 Dec 2026 (`8cd8f67`). This repository starts a clean implementation of the revised idea on 5 Dec 2026. Commit dates are not backdated.
+
+## 华语计划
+
+- [手机 App 使用流程](docs/APP-WORKFLOW-ZH.md)
+- [SDLC 开发流程](docs/SDLC-ZH.md)
