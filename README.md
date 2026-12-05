@@ -20,3 +20,7 @@ The original Loststar repository began with a blind-box lunch plan on 1 Dec 2026
 
 - [手机 App 使用流程](docs/APP-WORKFLOW-ZH.md)
 - [SDLC 开发流程](docs/SDLC-ZH.md)
+
+## Run locally
+
+Run `python server.py`, then open http://127.0.0.1:8765/. See [local testing](docs/LOCAL-TEST-ZH.md).
