@@ -1,6 +1,6 @@
 {
-  "name": "LunchMatch",
-  "short_name": "LunchMatch",
+  "name": "MealMatch",
+  "short_name": "MealMatch",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#faf3e4",
