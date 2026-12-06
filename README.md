@@ -1,16 +1,12 @@
-# LunchMatch
+# MealMatch
 
-A campus lunch experiment: find nearby students ordering at the same time, choose a surprise meal within everyone's budget, then continue through a GrabFood Group Order link.
+Find a nearby meal group by restaurant or pickup point, join, and continue in Grab. Mystery meals can be offered separately by an organizer.
 
 ## The first test
 
-One campus area, one lunch window, and a small voluntary group. A host opens a GrabFood Group Order and shares its link. Participants choose their own food and pay separately in Grab. A team member has tested the shared-link and separate-payment flow; the location matching and blind-choice experience still need a real group pilot.
+The host selects a restaurant in Grab, imports the Group Order invitation, and selects a public pickup point. A participant finds and joins the group from a second phone. The host shares the Grab link when joining closes and can mark arrival manually.
 
-## Product boundary
-
-LunchMatch helps people form a group and decide where to eat. Grab handles the menu, checkout, payment, delivery, and order tracking. No one must share an exact home address with other participants. The first version uses a named campus pickup point and a short joining window.
-
-See [MVP.md](MVP.md) for the current flow. The earlier direct-cart idea and restaurant research remain in [docs](docs/) as dated background, not current integration claims.
+Use the [real-user trial guide](docs/REAL-USER-TRIAL-ZH.md) to record what a participant actually completes. MealMatch does not place orders, verify payments, or track Grab delivery. The public release has the experimental lunch intent and separate test checkout switched off.
 
 ## Provenance
 
